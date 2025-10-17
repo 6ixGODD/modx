@@ -8,7 +8,6 @@ authors = [
 readme = "README.md"
 requires-python = "^3.11,<3.13"
 dependencies = [
-    "openai (>=1.101.0,<2.0.0)",
     "argon2-cffi (>=25.1.0,<26.0.0)",
     "fastapi (>=0.116.1,<0.117.0)",
     "pydantic (>=2.11.7,<3.0.0)",
@@ -24,19 +23,22 @@ dependencies = [
     "psutil (>=7.0.0,<8.0.0)",
     "beanie (>=2.0.0,<3.0.0)",
     "httpx[http2] (>=0.28.1,<0.29.0)",
-    "dotenv (>=0.9.9,<0.10.0)"
+    "dotenv (>=0.9.9,<0.10.0)",
+    "openai (>=2.4.0,<3.0.0)",
+    "personax @ git+https://github.com/6ixGODD/personax.git"
 ]
 
 
 [project.optional-dependencies]
 test = [
+    "mypy (>=1.17.1,<2.0.0)",
+    "pylint (>=3.3.8,<4.0.0)",
     "pytest (>=8.4.1,<9.0.0)",
     "pytest-asyncio (>=1.1.0,<2.0.0)",
-    "mypy (>=1.17.1,<2.0.0)",
     "pytest-cov (>=7.0.0,<8.0.0)",
-    "pytest-mock (>=3.15.1,<4.0.0)"
+    "pytest-mock (>=3.15.1,<4.0.0)",
 ]
-dev = ["loguru (>=0.7.3,<0.8.0)", "yapf (>=0.43.0,<0.44.0)", "pylint (>=3.3.8,<4.0.0)", "isort (>=6.0.1,<7.0.0)"]
+dev = ["loguru (>=0.7.3,<0.8.0)", "yapf (>=0.43.0,<0.44.0)", "isort (>=6.0.1,<7.0.0)"]
 
 [tool.poetry.scripts]
 modx = "modx._cli:main"
