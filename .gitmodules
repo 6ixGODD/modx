@@ -1,0 +1,3 @@
+[submodule "deps/personax"]
+	path = deps/personax
+	url = https://github.com/6ixGODD/personax.git
