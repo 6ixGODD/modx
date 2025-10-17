@@ -34,7 +34,7 @@ class WatchedResource(abc.ABC, LoggingTagMixin, t.Generic[T]):
         self.data: T | None = None
         self.backup: T | None = None
         self.lock = threading.RLock()
-        self.observer: obsrv.Observer | None = None
+        self.observer: t.Optional[obsrv.Observer] = None
 
         self.load()
         self.watch()
@@ -75,3 +75,5 @@ class WatchedResource(abc.ABC, LoggingTagMixin, t.Generic[T]):
 
     def __del__(self):
         self.stop()
+        del self.backup
+        del self.data
