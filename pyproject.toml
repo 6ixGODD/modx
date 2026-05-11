@@ -24,7 +24,7 @@ dependencies = [
     "beanie (>=2.0.0,<3.0.0)",
     "httpx[http2] (>=0.28.1,<0.29.0)",
     "dotenv (>=0.9.9,<0.10.0)",
-    "openai (>=2.4.0,<3.0.0)",
+    "openai (>=2.36.0,<3.0.0)",
     "personax @ git+https://github.com/6ixGODD/personax.git"
 ]
 
